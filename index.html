@@ -1,0 +1,211 @@
+<!-- ===============================
+ Talent Training Center (SEC)
+ Website mẫu đa trang
+ =============================== -->
+
+<!-- ========== style.css ========== -->
+<style>
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+header {
+  background-color: #1E2C7A;
+  color: white;
+  padding: 10px 0;
+}
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  display: inline-block;
+}
+.logo span {
+  color: #C8102E;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+nav ul li {
+  margin: 0 15px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+nav ul li a:hover {
+  text-decoration: underline;
+}
+.hero {
+  background: linear-gradient(rgba(30,44,122,0.8), rgba(30,44,122,0.8)),
+              url('https://images.unsplash.com/photo-1600195077075-7c815f540b8c?auto=format&fit=crop&w=1350&q=80');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+.hero p {
+  font-size: 1.2rem;
+}
+section {
+  padding: 50px 20px;
+}
+h2 {
+  color: #1E2C7A;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.course-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+.course {
+  border: 1px solid #ddd;
+  padding: 20px;
+  width: 300px;
+  border-radius: 8px;
+  background: #fafafa;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+.course h3 {
+  color: #C8102E;
+}
+footer {
+  background: #1E2C7A;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+footer p {
+  margin: 5px 0;
+}
+a.btn {
+  display: inline-block;
+  background: #C8102E;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+  margin-top: 20px;
+}
+a.btn:hover {
+  background: #e91f2c;
+}
+</style>
+
+<!-- ========== index.html (Trang chủ) ========== -->
+<div id="index-page">
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Talent Training Center <span>(SEC)</span></div>
+        <ul>
+          <li><a href="#index-page">Trang chủ</a></li>
+          <li><a href="#about-page">Giới thiệu</a></li>
+          <li><a href="#courses-page">Khóa học</a></li>
+          <li><a href="#news-page">Tin tức</a></li>
+          <li><a href="#contact-page">Liên hệ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Phát triển toàn diện: Kỹ năng – Tư duy – Ngôn ngữ</h1>
+    <p>Rèn luyện kỹ năng sống, phát triển tư duy và bồi dưỡng ngôn ngữ cùng Talent Training Center (SEC).</p>
+    <a href="#courses-page" class="btn">Khám phá khóa học</a>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Về chúng tôi</h2>
+      <p>Talent Training Center (SEC) là trung tâm đào tạo kỹ năng sống, tư duy logic và ngôn ngữ cho trẻ em và thanh thiếu niên tại Ninh Bình. 
+      Chúng tôi hướng đến việc giúp học viên phát triển toàn diện, tự tin và năng động trong học tập và cuộc sống.</p>
+    </div>
+  </section>
+</div>
+
+<!-- ========== about.html (Giới thiệu) ========== -->
+<div id="about-page" class="container">
+  <h2>Giới thiệu trung tâm</h2>
+  <p><strong>Talent Training Center (SEC)</strong> được thành lập với sứ mệnh giúp thế hệ trẻ Việt Nam rèn luyện kỹ năng, phát triển tư duy và làm chủ ngôn ngữ.</p>
+  <p>Với phương châm “Học qua trải nghiệm – Trưởng thành qua hành động”, SEC không chỉ giảng dạy mà còn tạo ra môi trường học tập tích cực, nơi mỗi học viên được thể hiện bản thân và phát huy tiềm năng.</p>
+</div>
+
+<!-- ========== courses.html (Khóa học) ========== -->
+<div id="courses-page">
+  <section class="container">
+    <h2>Các chương trình đào tạo</h2>
+    <div class="course-list">
+      <div class="course">
+        <h3>Kỹ năng sống</h3>
+        <ul>
+          <li>Giao tiếp & ứng xử</li>
+          <li>Tự lập – tự tin</li>
+          <li>Quản lý cảm xúc</li>
+        </ul>
+      </div>
+      <div class="course">
+        <h3>Tư duy logic – Tính toán</h3>
+        <ul>
+          <li>Tư duy phản biện</li>
+          <li>Giải quyết vấn đề</li>
+          <li>Ứng dụng toán học</li>
+        </ul>
+      </div>
+      <div class="course">
+        <h3>Bồi dưỡng ngôn ngữ</h3>
+        <ul>
+          <li>Tiếng Việt: Viết sáng tạo, giao tiếp tự tin</li>
+          <li>Tiếng Anh: Giao tiếp, phản xạ, phát âm chuẩn</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== news.html (Tin tức) ========== -->
+<div id="news-page" class="container">
+  <h2>Tin tức & Hoạt động</h2>
+  <p>🎉 Lớp “Tự tin thuyết trình trước đám đông” khai giảng ngày 5/12/2025.</p>
+  <p>📸 Hoạt động ngoại khóa tháng 11: “Trải nghiệm kỹ năng sống tại Khu sinh thái Ninh Bình”.</p>
+</div>
+
+<!-- ========== contact.html (Liên hệ) ========== -->
+<div id="contact-page" class="container">
+  <h2>Liên hệ</h2>
+  <p><strong>Talent Training Center (SEC)</strong></p>
+  <p>📍 <b>Trụ sở chính:</b> Km4, QL21A, Tổ dân phố số 4, Phường Mỹ Lộc, Tỉnh Ninh Bình</p>
+  <p>🏫 <b>Cơ sở 2:</b> Thôn Phấn Đài (Mỹ Thành cũ), Phường Mỹ Lộc, Tỉnh Ninh Bình</p>
+  <p>🏫 <b>Cơ sở 3:</b> TDP số 3, Phường Mỹ Lộc, Tỉnh Ninh Bình</p>
+  <p>📞 <b>Hotline:</b> 0986.309.511 – 0975.733.852</p>
+  <p>📧 <b>Email:</b> dangtuanviet282002@gmail.com</p>
+</div>
+
+<!-- ========== footer ========== -->
+<footer>
+  <p>© 2025 Talent Training Center (SEC) – Trung tâm Kỹ năng sống.</p>
+  <p>Phát triển toàn diện: Kỹ năng – Tư duy – Ngôn ngữ</p>
+</footer>
